@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Competition List</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px;
+}
+
+/* TABLE STYLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+/* ID NO clickable */
+.id-no {
+    color: blue;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* FULL SCREEN OVERLAY */
+#fullscreenID {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #000;
+    color: #fff;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* BIG ID TEXT */
+#fullscreenID h1 {
+    font-size: 300px;
+}
+
+/* ❌ CLOSE ICON */
+#closeIcon {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 40px;
+    cursor: pointer;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Competition Final List – Junior</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID No</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td class="id-no" onclick="openID('JR10')">JR10</td></tr>
+        <tr><td class="id-no" onclick="openID('JR12')">JR12</td></tr>
+        <tr><td class="id-no" onclick="openID('JR14')">JR14</td></tr>
+        <tr><td class="id-no" onclick="openID('JR47')">JR47</td></tr>
+    </tbody>
+</table>
+
+<h2>Competition Final List – Sub Junior</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID No</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td class="id-no" onclick="openID('SJ2')">SJ2</td></tr>
+        <tr><td class="id-no" onclick="openID('SJ3')">SJ3</td></tr>
+        <tr><td class="id-no" onclick="openID('SJ4')">SJ4</td></tr>
+        <tr><td class="id-no" onclick="openID('SJ5')">SJ5</td></tr>
+        <tr><td class="id-no" onclick="openID('SJ48')">SJ48</td></tr>
+    </tbody>
+</table>
+
+<h2>Nrithya Mayuri Solo Seniors</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID No</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td class="id-no" onclick="openID('Sr-25')">Sr-25</td></tr>
+        <tr><td class="id-no" onclick="openID('Sr-26')">Sr-26</td></tr>
+        <tr><td class="id-no" onclick="openID('Sr-27')">Sr-27</td></tr>
+    </tbody>
+</table>
+
+<h2>Nrithya Mayuri Groups</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID No</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td class="id-no" onclick="openID('GPSJR-39')">GPSJR-39</td></tr>
+        <tr><td class="id-no" onclick="openID('GPSR-56')">GPSR-56</td></tr>
+        <tr><td class="id-no" onclick="openID('GPSJR-57')">GPSJR-57</td></tr>
+        <tr><td class="id-no" onclick="openID('GPJR-40')">GPJR-40</td></tr>
+
+    </tbody>
+</table>
+
+
+<!-- FULL SCREEN ID VIEW -->
+<div id="fullscreenID">
+    <div id="closeIcon" onclick="closeID()">✕</div>
+    <h1 id="showID"></h1>
+</div>
+
+<script>
+function openID(id) {
+    document.getElementById("showID").innerText = id;
+    document.getElementById("fullscreenID").style.display = "flex";
+}
+
+function closeID() {
+    document.getElementById("fullscreenID").style.display = "none";
+}
+</script>
+
+</body>
+</html>
